@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "629183919887",
+    "project_id": "flutter-auth-app-215bb",
+    "storage_bucket": "flutter-auth-app-215bb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:629183919887:android:f16519926c7742d71d707a",
+        "android_client_info": {
+          "package_name": "com.example.mercado_auth_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbL1q0Qm-ee43ZwwzQ0FpYwwJaRgNJowY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
